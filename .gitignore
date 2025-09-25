@@ -1,0 +1,36 @@
+# Ambiente virtual
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+*.ipynb_checkpoints/*
+__pycache__/
+
+# Cache e compilados
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+*.egg-info/
+__pycache__/
+
+# Dados e índices locais
+index/
+*.pdf
+
+# Logs
+*.log
+*.out
+*.err
+
+# Configs do sistema/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Instalação temporária
+installed.txt
